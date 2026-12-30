@@ -7,6 +7,9 @@ Student Exam Score Predictor is a Machine Learning based application that predic
 
 The project uses Linear Regression to estimate student exam performance and Streamlit to provide an interactive web interface.
 
+Live Demo:- https://student-exam-score-predictor-lk4pcncnckmuizhvpgahxz.streamlit.app/
+
+
 ## Project Objectives
 
 - Predict student final examination scores.
